@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local data and experiments
+D:/dataset/
+dataset/
+splits/
+splits_v2/
+error_analysis/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Keep only the production checkpoint in Git
+models/*.pth
+!models/best_cnn_v2.pth
